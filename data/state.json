@@ -14,7 +14,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (69 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (70 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -77,7 +77,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-09-17",
     "first_seen": "2026-09-10",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-10-09",
     "remediation": [],
     "independent_sources": 3,
@@ -696,6 +696,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -714,7 +720,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (32 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (33 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -755,7 +761,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-10-24",
     "first_seen": "2026-10-17",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-11-15",
     "remediation": [],
     "independent_sources": 3,
@@ -1134,6 +1140,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -1152,7 +1164,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (35 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (36 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -1193,7 +1205,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-10-20",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-11-12",
     "remediation": [],
     "independent_sources": 3,
@@ -1596,6 +1608,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -1614,7 +1632,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (18 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (19 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -1655,7 +1673,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-11-07",
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-11-29",
     "remediation": [],
     "independent_sources": 3,
@@ -1950,6 +1968,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -1968,7 +1992,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (18 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (19 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -2009,7 +2033,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-11-07",
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-11-29",
     "remediation": [],
     "independent_sources": 3,
@@ -2304,6 +2328,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -2330,9 +2360,9 @@
         "confidence": 0.99,
         "statement": "CISA KEV catalog: Microsoft Exchange Server - Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user. (added 2026-12-07, remediation due 2026-12-10).",
         "first_observed": "2026-12-07",
-        "last_observed": "2026-12-17",
+        "last_observed": "2026-12-18",
         "supports": true,
-        "collected_at": "2026-12-17T11:31:16+00:00",
+        "collected_at": "2026-12-18T11:31:21+00:00",
         "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
       },
       {
@@ -2341,9 +2371,9 @@
         "confidence": 0.6,
         "statement": "Declared reachable per config/watchlist.json (matched 'microsoft exchange server'). Edit that file to reflect your real environment.",
         "first_observed": "2026-12-08",
-        "last_observed": "2026-12-17",
+        "last_observed": "2026-12-18",
         "supports": true,
-        "collected_at": "2026-12-17",
+        "collected_at": "2026-12-18",
         "source_url": null
       },
       {
@@ -2352,9 +2382,9 @@
         "confidence": 0.6,
         "statement": "Sector relevance for 'microsoft exchange server' declared as 'airlines and healthcare' in config/watchlist.json; this is a self-declared judgment, not independently corroborated.",
         "first_observed": "2026-12-08",
-        "last_observed": "2026-12-17",
+        "last_observed": "2026-12-18",
         "supports": true,
-        "collected_at": "2026-12-17",
+        "collected_at": "2026-12-18",
         "source_url": null
       }
     ],
@@ -2363,8 +2393,8 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-17",
-    "last_evidence_at": "2026-12-17",
+    "last_seen": "2026-12-18",
+    "last_evidence_at": "2026-12-18",
     "remediation": [],
     "independent_sources": 3,
     "circular_reporting": false,
@@ -2430,6 +2460,12 @@
         "state": "UNCHANGED",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "UNCHANGED",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -2448,7 +2484,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (69 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (70 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -2500,7 +2536,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-09-18",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-10-09",
     "remediation": [],
     "independent_sources": 3,
@@ -3113,6 +3149,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -3131,7 +3173,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (83 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (84 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -3183,7 +3225,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-09-18",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-25",
     "remediation": [],
     "independent_sources": 3,
@@ -3814,6 +3856,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -3832,7 +3880,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (51 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (52 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -3873,7 +3921,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-10-06",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-10-27",
     "remediation": [],
     "independent_sources": 3,
@@ -4366,6 +4414,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -4384,7 +4438,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (51 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (52 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -4425,7 +4479,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-10-06",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-10-27",
     "remediation": [],
     "independent_sources": 3,
@@ -4918,6 +4972,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -4936,7 +4996,7 @@
     },
     "severity": "high",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (44 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (45 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "cisa_kev",
@@ -4977,7 +5037,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-10-12",
     "first_seen": "2026-10-05",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-11-03",
     "remediation": [],
     "independent_sources": 3,
@@ -5428,6 +5488,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 50.59,
         "severity": "high"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 50.59,
+        "severity": "high"
       }
     ]
   },
@@ -5446,7 +5512,7 @@
     },
     "severity": "low",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (63 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (64 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "nvd",
@@ -5476,7 +5542,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-11-14",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-10-15",
     "remediation": [],
     "independent_sources": 2,
@@ -5867,6 +5933,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 28.35,
         "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 28.35,
+        "severity": "low"
       }
     ]
   },
@@ -5885,7 +5957,7 @@
     },
     "severity": "low",
     "state": "PENDING_VERIFICATION",
-    "change": "No supporting evidence today (73 day(s) since last observed); not yet treated as reduced risk.",
+    "change": "No supporting evidence today (74 day(s) since last observed); not yet treated as reduced risk.",
     "evidence": [
       {
         "source": "nvd",
@@ -5915,7 +5987,7 @@
     "verification_method": "Re-scan the asset and confirm the vulnerability signature is no longer detected.",
     "deadline": "2026-11-04",
     "first_seen": "2026-10-05",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-10-05",
     "remediation": [],
     "independent_sources": 2,
@@ -6366,6 +6438,12 @@
         "state": "PENDING_VERIFICATION",
         "score": 28.35,
         "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "PENDING_VERIFICATION",
+        "score": 28.35,
+        "severity": "low"
       }
     ]
   },
@@ -6384,7 +6462,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -6403,7 +6481,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -6911,6 +6989,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -6932,7 +7016,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -6951,7 +7035,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -7459,6 +7543,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -7480,7 +7570,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -7499,7 +7589,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -8007,6 +8097,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -8028,7 +8124,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -8047,7 +8143,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -8555,6 +8651,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -8576,7 +8678,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -8595,7 +8697,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -9103,6 +9205,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -9124,7 +9232,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -9143,7 +9251,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -9651,6 +9759,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -9672,7 +9786,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -9691,7 +9805,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -10199,6 +10313,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -10220,7 +10340,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -10239,7 +10359,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -10747,6 +10867,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -10768,7 +10894,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -10787,7 +10913,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -11295,6 +11421,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -11316,7 +11448,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -11335,7 +11467,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -11843,6 +11975,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -11864,7 +12002,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -11883,7 +12021,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -12391,6 +12529,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -12412,7 +12556,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -12431,7 +12575,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -12939,6 +13083,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -12960,7 +13110,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -12979,7 +13129,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -13487,6 +13637,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -13508,7 +13664,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 84 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 85 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -13527,7 +13683,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-24",
     "remediation": [],
     "independent_sources": 1,
@@ -14038,6 +14194,12 @@
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
       }
     ]
   },
@@ -14056,7 +14218,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -14075,7 +14237,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -14583,6 +14745,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -14604,7 +14772,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -14623,7 +14791,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -15131,6 +15299,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -15152,7 +15326,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -15171,7 +15345,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -15679,6 +15853,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -15700,7 +15880,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -15719,7 +15899,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -16227,6 +16407,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -16248,7 +16434,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -16267,7 +16453,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -16775,6 +16961,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -16796,7 +16988,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -16815,7 +17007,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -17323,6 +17515,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -17344,7 +17542,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -17363,7 +17561,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -17871,6 +18069,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -17892,7 +18096,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -17911,7 +18115,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -18419,6 +18623,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -18440,7 +18650,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -18459,7 +18669,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -18967,6 +19177,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -18988,7 +19204,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -19007,7 +19223,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -19515,6 +19731,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -19536,7 +19758,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -19555,7 +19777,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -20063,6 +20285,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -20084,7 +20312,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -20103,7 +20331,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -20611,6 +20839,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -20632,7 +20866,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -20651,7 +20885,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -21159,6 +21393,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -21180,7 +21420,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -21199,7 +21439,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -21707,6 +21947,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -21728,7 +21974,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -21747,7 +21993,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -22255,6 +22501,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -22276,7 +22528,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 82 day(s), past the 2-day freshness window for this finding type.",
+    "change": "No supporting evidence for 83 day(s), past the 2-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-cluster",
@@ -22295,7 +22547,7 @@
     "verification_method": "Confirm the indicator no longer appears in egress or DNS telemetry after blocking.",
     "deadline": "2026-10-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-26",
     "remediation": [],
     "independent_sources": 1,
@@ -22806,6 +23058,12 @@
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
       }
     ]
   },
@@ -22824,7 +23082,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -22843,7 +23101,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -23327,6 +23585,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -23348,7 +23612,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -23367,7 +23631,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -23851,6 +24115,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -23872,7 +24142,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -23891,7 +24161,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -24375,6 +24645,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -24396,7 +24672,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -24415,7 +24691,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -24899,6 +25175,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -24920,7 +25202,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -24939,7 +25221,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -25423,6 +25705,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -25444,7 +25732,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -25463,7 +25751,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -25947,6 +26235,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -25968,7 +26262,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -25987,7 +26281,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -26471,6 +26765,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -26492,7 +26792,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -26511,7 +26811,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -26995,6 +27295,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -27016,7 +27322,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -27035,7 +27341,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -27519,6 +27825,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -27540,7 +27852,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -27559,7 +27871,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -28043,6 +28355,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -28064,7 +28382,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -28083,7 +28401,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -28567,6 +28885,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -28588,7 +28912,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -28607,7 +28931,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -29091,6 +29415,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
@@ -29112,7 +29442,7 @@
     },
     "severity": "low",
     "state": "STALE",
-    "change": "No supporting evidence for 79 day(s), past the 3-day freshness window for this finding type.",
+    "change": "No supporting evidence for 80 day(s), past the 3-day freshness window for this finding type.",
     "evidence": [
       {
         "source": "threat-ingest-censys",
@@ -29131,7 +29461,7 @@
     "verification_method": "Re-query the provider and compare its latest observation; absence alone is not remediation.",
     "deadline": "2026-10-29",
     "first_seen": "2026-09-29",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "last_evidence_at": "2026-09-29",
     "remediation": [],
     "independent_sources": 1,
@@ -29615,6 +29945,12 @@
       },
       {
         "day": "2026-12-17",
+        "state": "STALE",
+        "score": 5.25,
+        "severity": "low"
+      },
+      {
+        "day": "2026-12-18",
         "state": "STALE",
         "score": 5.25,
         "severity": "low"
